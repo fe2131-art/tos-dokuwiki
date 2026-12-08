@@ -1,0 +1,61 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official DokuWiki image, release 2026-07-14d (the
+    # upstream date+hotfix-letter versioning; PHP 8.4 +
+    # Apache in one container, GPL-2.0, port 8080).
+    # This is the image the DokuWiki project itself
+    # publishes on Docker Hub as dokuwiki/dokuwiki.
+    image: dokuwiki/dokuwiki:2026-07-14d
+    container_name: __APP_ID__
+    hostname: dokuwiki
+    restart: unless-stopped
+    volumes:
+      # Official layout: the single /storage volume holds
+      # all user data (pages, revisions, media, accounts,
+      # configuration and user-installed extensions).
+      # DokuWiki is flat-file based, so no database is
+      # needed. Back the whole TOS data folder up with
+      # the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/storage
+    # Web interface only (Apache listens on port 8080
+    # inside the container).
+    ports:
+      - "18135:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # The image's documented timezone knob for PHP.
+      - PHP_TIMEZONE=${TZ:-Asia/Shanghai}
+    # No user: override — the image entrypoint runs as
+    # root, chowns /storage to www-data, runs the storage
+    # setup as www-data (33:33) and Apache drops
+    # privileges itself.
+    # No command: override — the image Entrypoint boots
+    # Apache (apache2-foreground) as-is.
+    # No credentials are packaged and no account is
+    # pre-created: on first use the web interface runs
+    # the DokuWiki installer (install.php), where the
+    # user creates the administrator account and sets
+    # the access policy. Until the installer is finished
+    # anyone who can reach the port could claim the
+    # setup, so the .lang says to complete it immediately
+    # and not expose the port beyond the LAN before then,
+    # in all 26 languages. No mail server is included;
+    # password-reset/notification e-mail needs an
+    # external SMTP setup (also disclosed).
+    healthcheck:
+      # The image's own built-in healthcheck (curl of
+      # /health.php, which boots DokuWiki's init), with
+      # proxy variables unset for the probe so a proxy
+      # variable cannot divert it.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY curl --silent --fail-with-body http://127.0.0.1:8080/health.php || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+x-app-meta:
+  web:
+    port: 18135
+    protocol: http

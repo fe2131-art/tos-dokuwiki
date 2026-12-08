@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the DokuWiki TOS 7 Docker application.
+# File name MUST be: dokuwiki.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki 是为 TerraMaster NAS 打造的开源 wiki：页面、修订记录和媒体文件都以纯文本文件形式存储，无需数据库。基于 DokuWiki 官方容器镜像打包（GPL-2.0 许可证），单个容器即是完整安装。所有 wiki 数据都存储在 TOS 数据文件夹中，请将该文件夹与 NAS 的其他数据一并备份。没有预先创建的账户：首次使用时，请在浏览器中运行 DokuWiki 安装程序，创建管理员账户并设置访问策略。在安装程序完成之前，任何能访问该端口的人都可能抢先完成设置，因此请立即完成安装，并且在此之前不要将端口暴露到局域网之外。本应用不包含邮件服务器，密码重置和通知邮件需要另外配置外部 SMTP。"
+
+[zh-hk]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki 是為 TerraMaster NAS 打造的開源 wiki：頁面、修訂記錄和媒體檔案都以純文字檔案形式儲存，無需資料庫。基於 DokuWiki 官方容器映像打包（GPL-2.0 授權），單個容器即是完整安裝。所有 wiki 資料都儲存在 TOS 資料資料夾中，請將該資料夾與 NAS 的其他資料一併備份。沒有預先建立的帳戶：首次使用時，請在瀏覽器中執行 DokuWiki 安裝程式，建立管理員帳戶並設定存取策略。在安裝程式完成之前，任何能存取該連接埠的人都可能搶先完成設定，因此請立即完成安裝，並且在此之前不要將連接埠暴露到區域網路之外。本應用不包含郵件伺服器，密碼重設和通知郵件需要另外設定外部 SMTP。"
+
+[en-us]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki is an open-source wiki for your TerraMaster NAS: pages, revisions and media are stored as plain text files, with no database needed. Packaged from the official DokuWiki container image (GPL-2.0 license), a single container is a complete installation. All wiki data is stored in the TOS data folder, so back that folder up with the rest of your NAS data. No account is pre-created: on first use, run the DokuWiki installer in your browser to create the administrator account and set the access policy. Until you finish the installer, anyone who can reach the port could claim the setup, so complete it immediately and do not expose the port beyond your LAN before then. No mail server is included, so password-reset and notification e-mail need an external SMTP setup."
+
+[ko-kr]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki는 TerraMaster NAS를 위한 오픈소스 위키입니다. 페이지, 수정 기록, 미디어가 일반 텍스트 파일로 저장되며 데이터베이스가 필요 없습니다. DokuWiki 공식 컨테이너 이미지(GPL-2.0 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치입니다. 모든 위키 데이터는 TOS 데이터 폴더에 저장되므로 해당 폴더를 NAS의 다른 데이터와 함께 백업하세요. 미리 만들어진 계정은 없습니다. 처음 사용할 때 브라우저에서 DokuWiki 설치 프로그램을 실행해 관리자 계정을 만들고 접근 정책을 설정하세요. 설치 프로그램을 마칠 때까지 포트에 접근할 수 있는 누구나 설정을 차지할 수 있으므로 즉시 완료하고, 그전까지는 포트를 LAN 밖에 노출하지 마세요. 메일 서버가 포함되어 있지 않으므로 비밀번호 재설정 및 알림 메일에는 외부 SMTP 설정이 필요합니다."
+
+[ja-jp]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki は TerraMaster NAS のためのオープンソース wiki です。ページ・履歴・メディアはプレーンテキストファイルとして保存され、データベースは不要です。DokuWiki 公式コンテナイメージ（GPL-2.0 ライセンス）でパッケージ化され、単一コンテナで完全なインストールとなります。すべての wiki データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にそのフォルダをバックアップしてください。アカウントは事前に作成されていません。初回利用時にブラウザで DokuWiki インストーラーを実行し、管理者アカウントを作成してアクセスポリシーを設定してください。インストーラーが完了するまでは、ポートに到達できる誰でもセットアップを乗っ取れてしまうため、すぐに完了し、それまではポートを LAN 外へ公開しないでください。メールサーバーは含まれていないため、パスワードリセットや通知メールには外部 SMTP の設定が必要です。"
+
+[de-de]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki ist ein Open-Source-Wiki für Ihr TerraMaster NAS: Seiten, Versionen und Medien werden als reine Textdateien gespeichert, eine Datenbank ist nicht nötig. Gepackt aus dem offiziellen DokuWiki-Container-Image (GPL-2.0-Lizenz) ist ein einzelner Container eine vollständige Installation. Alle Wiki-Daten liegen im TOS-Datenordner, sichern Sie diesen Ordner daher mit den übrigen NAS-Daten. Es ist kein Konto vorkonfiguriert: Führen Sie bei der ersten Verwendung den DokuWiki-Installer im Browser aus, um das Administratorkonto anzulegen und die Zugriffsrichtlinie festzulegen. Bis der Installer abgeschlossen ist, könnte jeder, der den Port erreicht, die Einrichtung übernehmen, schließen Sie sie daher sofort ab und legen Sie den Port vorher nicht außerhalb Ihres LAN offen. Es ist kein Mailserver enthalten, für Passwort-Reset- und Benachrichtigungs-E-Mails ist eine externe SMTP-Konfiguration nötig."
+
+[fr-fr]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki est un wiki open source pour votre NAS TerraMaster : les pages, les révisions et les médias sont stockés en fichiers texte brut, sans base de données. Empaqueté à partir de l'image de conteneur officielle DokuWiki (licence GPL-2.0), un seul conteneur constitue une installation complète. Toutes les données du wiki sont stockées dans le dossier de données TOS, sauvegardez donc ce dossier avec le reste de vos données NAS. Aucun compte n'est pré-créé : lors de la première utilisation, lancez l'installateur DokuWiki dans votre navigateur pour créer le compte administrateur et définir la politique d'accès. Tant que l'installateur n'est pas terminé, toute personne pouvant atteindre le port pourrait s'approprier la configuration, terminez-la donc immédiatement et n'exposez pas le port au-delà de votre LAN avant cela. Aucun serveur de messagerie n'est inclus, les e-mails de réinitialisation de mot de passe et de notification nécessitent une configuration SMTP externe."
+
+[it-it]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki è un wiki open source per il tuo NAS TerraMaster: pagine, revisioni e media sono archiviati come file di testo semplice, senza bisogno di un database. Pacchettizzato dall'immagine container ufficiale DokuWiki (licenza GPL-2.0), un singolo container è un'installazione completa. Tutti i dati del wiki sono archiviati nella cartella dati TOS, quindi esegui il backup di quella cartella insieme al resto dei dati del NAS. Nessun account è pre-creato: al primo utilizzo, esegui l'installer di DokuWiki nel browser per creare l'account amministratore e impostare la policy di accesso. Finché non completi l'installer, chiunque possa raggiungere la porta potrebbe appropriarsi della configurazione, quindi completala subito e non esporre la porta oltre la LAN prima di allora. Non è incluso alcun server di posta, quindi le e-mail di reimpostazione password e di notifica richiedono una configurazione SMTP esterna."
+
+[es-es]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki es un wiki de código abierto para tu NAS TerraMaster: las páginas, revisiones y medios se guardan como archivos de texto plano, sin necesidad de base de datos. Empaquetado desde la imagen de contenedor oficial de DokuWiki (licencia GPL-2.0), un solo contenedor es una instalación completa. Todos los datos del wiki se guardan en la carpeta de datos de TOS, así que haz copia de esa carpeta junto con el resto de datos del NAS. No hay ninguna cuenta pre-creada: en el primer uso, ejecuta el instalador de DokuWiki en tu navegador para crear la cuenta de administrador y definir la política de acceso. Hasta que termines el instalador, cualquiera que pueda llegar al puerto podría apropiarse de la configuración, así que complétalo de inmediato y no expongas el puerto fuera de tu LAN antes de eso. No se incluye servidor de correo, por lo que los correos de restablecimiento de contraseña y notificación necesitan una configuración SMTP externa."
+
+[hu-hu]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "A DokuWiki egy nyílt forráskódú wiki a TerraMaster NAS-hoz: az oldalak, változatok és médiafájlok egyszerű szövegfájlokként tárolódnak, adatbázisra nincs szükség. A hivatalos DokuWiki konténerképből csomagolva (GPL-2.0 licenc) egyetlen konténer teljes telepítést ad. Minden wiki-adat a TOS adatmappában tárolódik, ezért mentse ezt a mappát a NAS többi adatával együtt. Nincs előre létrehozott fiók: első használatkor futtassa a DokuWiki telepítőt a böngészőben a rendszergazdai fiók létrehozásához és a hozzáférési szabályzat beállításához. Amíg a telepítő be nem fejeződik, bárki, aki eléri a portot, átveheti a beállítást, ezért azonnal fejezze be, és addig ne tegye elérhetővé a portot a LAN-on kívül. Levelezőszerver nincs mellékelve, a jelszó-visszaállító és értesítő e-mailekhez külső SMTP-beállítás szükséges."
+
+[pl-pl]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki to wiki o otwartym kodzie źródłowym dla Twojego NAS TerraMaster: strony, wersje i media są przechowywane jako zwykłe pliki tekstowe, bez potrzeby bazy danych. Spakowane z oficjalnego obrazu kontenera DokuWiki (licencja GPL-2.0), pojedynczy kontener to kompletna instalacja. Wszystkie dane wiki są przechowywane w folderze danych TOS, więc twórz kopię tego folderu wraz z resztą danych NAS. Żadne konto nie jest wstępnie utworzone: przy pierwszym użyciu uruchom instalator DokuWiki w przeglądarce, aby utworzyć konto administratora i ustawić politykę dostępu. Dopóki nie ukończysz instalatora, każdy, kto może dotrzeć do portu, mógłby przejąć konfigurację, więc ukończ go natychmiast i nie wystawiaj portu poza LAN przedtem. Serwer poczty nie jest dołączony, więc e-maile resetowania hasła i powiadomień wymagają zewnętrznej konfiguracji SMTP."
+
+[tr-tr]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki, TerraMaster NAS'ınız için açık kaynaklı bir vikidir: sayfalar, sürümler ve medya düz metin dosyaları olarak saklanır, veritabanı gerekmez. Resmi DokuWiki konteyner görüntüsünden (GPL-2.0 lisansı) paketlenmiştir, tek bir konteyner eksiksiz bir kurulumdur. Tüm viki verileri TOS veri klasöründe saklanır, bu yüzden bu klasörü NAS verilerinizin geri kalanıyla birlikte yedekleyin. Önceden oluşturulmuş hesap yoktur: ilk kullanımda, yönetici hesabını oluşturmak ve erişim politikasını ayarlamak için tarayıcınızda DokuWiki yükleyicisini çalıştırın. Yükleyiciyi bitirene kadar porta ulaşabilen herkes kurulumu ele geçirebilir, bu yüzden hemen tamamlayın ve o zamana kadar portu LAN'ınızın dışına açmayın. Posta sunucusu dahil değildir, bu nedenle parola sıfırlama ve bildirim e-postaları harici bir SMTP kurulumu gerektirir."
+
+[ru-ru]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki — это вики с открытым исходным кодом для вашего TerraMaster NAS: страницы, ревизии и медиа хранятся как обычные текстовые файлы, база данных не нужна. Упаковано из официального образа контейнера DokuWiki (лицензия GPL-2.0), один контейнер — это полная установка. Все данные вики хранятся в папке данных TOS, поэтому создавайте резервную копию этой папки вместе с остальными данными NAS. Учётная запись заранее не создана: при первом использовании запустите установщик DokuWiki в браузере, чтобы создать учётную запись администратора и задать политику доступа. Пока вы не завершите установщик, любой, кто может достичь порта, сможет захватить настройку, поэтому завершите её немедленно и не открывайте порт за пределы LAN до этого. Почтовый сервер не включён, поэтому для писем сброса пароля и уведомлений нужна внешняя настройка SMTP."
+
+[pt-pt]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "O DokuWiki é um wiki de código aberto para o seu NAS TerraMaster: páginas, revisões e média são guardados como ficheiros de texto simples, sem necessidade de base de dados. Empacotado a partir da imagem de contentor oficial do DokuWiki (licença GPL-2.0), um único contentor é uma instalação completa. Todos os dados do wiki são guardados na pasta de dados TOS, por isso faça cópia dessa pasta com o resto dos dados do NAS. Nenhuma conta é pré-criada: na primeira utilização, execute o instalador do DokuWiki no navegador para criar a conta de administrador e definir a política de acesso. Até concluir o instalador, qualquer pessoa que consiga chegar à porta pode apropriar-se da configuração, por isso conclua-o imediatamente e não exponha a porta para fora da LAN antes disso. Não está incluído servidor de correio, pelo que os e-mails de reposição de palavra-passe e de notificação precisam de uma configuração SMTP externa."
+
+[cs-cz]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki je open-source wiki pro váš TerraMaster NAS: stránky, revize a média se ukládají jako prosté textové soubory, databáze není potřeba. Zabaleno z oficiálního kontejnerového obrazu DokuWiki (licence GPL-2.0), jediný kontejner je kompletní instalace. Všechna data wiki jsou uložena ve složce dat TOS, zálohujte proto tuto složku spolu se zbytkem dat NAS. Žádný účet není předvytvořen: při prvním použití spusťte v prohlížeči instalátor DokuWiki, vytvořte účet správce a nastavte zásady přístupu. Dokud instalátor nedokončíte, kdokoli, kdo se dostane k portu, by mohl převzít nastavení, dokončete jej proto okamžitě a port předtím nevystavujte mimo LAN. Poštovní server není součástí, e-maily pro reset hesla a oznámení proto vyžadují externí nastavení SMTP."
+
+[da-dk]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki er en open source-wiki til din TerraMaster NAS: sider, revisioner og medier gemmes som almindelige tekstfiler, ingen database er nødvendig. Pakket fra det officielle DokuWiki-containerimage (GPL-2.0-licens) er en enkelt container en komplet installation. Alle wiki-data gemmes i TOS-data-mappen, så sikkerhedskopier den mappe sammen med resten af dine NAS-data. Ingen konto er oprettet på forhånd: ved første brug skal du køre DokuWiki-installationsprogrammet i din browser for at oprette administratorkontoen og indstille adgangspolitikken. Indtil du afslutter installationsprogrammet, kan enhver, der kan nå porten, overtage opsætningen, så afslut den med det samme, og eksponer ikke porten uden for dit LAN før da. Ingen mailserver er inkluderet, så e-mails til nulstilling af adgangskode og notifikationer kræver en ekstern SMTP-opsætning."
+
+[nl-nl]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki is een open-source wiki voor uw TerraMaster NAS: pagina's, revisies en media worden als platte tekstbestanden opgeslagen, er is geen database nodig. Verpakt vanuit de officiële DokuWiki-containerimage (GPL-2.0-licentie) is één container een complete installatie. Alle wiki-gegevens worden opgeslagen in de TOS-gegevensmap, maak dus een back-up van die map samen met de rest van uw NAS-gegevens. Er is geen account vooraf aangemaakt: voer bij het eerste gebruik het DokuWiki-installatieprogramma in uw browser uit om het beheerdersaccount aan te maken en het toegangsbeleid in te stellen. Totdat u het installatieprogramma hebt voltooid, kan iedereen die de poort kan bereiken de installatie overnemen, voltooi het daarom onmiddellijk en stel de poort daarvoor niet bloot buiten uw LAN. Er is geen mailserver inbegrepen, dus e-mails voor wachtwoordreset en meldingen vereisen een externe SMTP-configuratie."
+
+[nb-no]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki er en wiki med åpen kildekode for din TerraMaster NAS: sider, revisjoner og medier lagres som vanlige tekstfiler, ingen database er nødvendig. Pakket fra det offisielle DokuWiki-containerbildet (GPL-2.0-lisens) er én container en komplett installasjon. Alle wiki-data lagres i TOS-data-mappen, så ta sikkerhetskopi av den mappen sammen med resten av NAS-dataene dine. Ingen konto er opprettet på forhånd: ved første bruk kjører du DokuWiki-installasjonsprogrammet i nettleseren for å opprette administratorkontoen og angi tilgangspolicyen. Inntil du fullfører installasjonsprogrammet, kan alle som kan nå porten overta oppsettet, så fullfør det umiddelbart og ikke eksponer porten utenfor LAN-et ditt før det. Ingen e-postserver er inkludert, så e-poster for tilbakestilling av passord og varsler krever et eksternt SMTP-oppsett."
+
+[sv-se]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki är en wiki med öppen källkod för din TerraMaster NAS: sidor, revisioner och media lagras som vanliga textfiler, ingen databas behövs. Paketerad från den officiella DokuWiki-containerbilden (GPL-2.0-licens) är en enda container en komplett installation. All wiki-data lagras i TOS-datamappen, säkerhetskopiera därför den mappen tillsammans med resten av din NAS-data. Inget konto är förskapat: vid första användning kör du DokuWiki-installationsprogrammet i webbläsaren för att skapa administratörskontot och ställa in åtkomstpolicyn. Tills du slutför installationsprogrammet kan vem som helst som når porten ta över installationen, slutför den därför omedelbart och exponera inte porten utanför ditt LAN innan dess. Ingen e-postserver ingår, så e-post för lösenordsåterställning och aviseringar kräver en extern SMTP-konfiguration."
+
+[el-gr]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "Το DokuWiki είναι ένα wiki ανοιχτού κώδικα για το TerraMaster NAS σας: οι σελίδες, οι αναθεωρήσεις και τα μέσα αποθηκεύονται ως απλά αρχεία κειμένου, χωρίς να χρειάζεται βάση δεδομένων. Συσκευασμένο από την επίσημη εικόνα container του DokuWiki (άδεια GPL-2.0), ένα μόνο container είναι μια πλήρης εγκατάσταση. Όλα τα δεδομένα του wiki αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας αυτού του φακέλου μαζί με τα υπόλοιπα δεδομένα του NAS σας. Δεν έχει δημιουργηθεί κανένας λογαριασμός εκ των προτέρων: στην πρώτη χρήση, εκτελέστε το πρόγραμμα εγκατάστασης του DokuWiki στο πρόγραμμα περιήγησής σας για να δημιουργήσετε τον λογαριασμό διαχειριστή και να ορίσετε την πολιτική πρόσβασης. Μέχρι να ολοκληρώσετε το πρόγραμμα εγκατάστασης, όποιος μπορεί να φτάσει στη θύρα θα μπορούσε να καταλάβει τη ρύθμιση, οπότε ολοκληρώστε το αμέσως και μην εκθέτετε τη θύρα εκτός του LAN σας πριν από αυτό. Δεν περιλαμβάνεται διακομιστής αλληλογραφίας, οπότε τα e-mail επαναφοράς κωδικού και ειδοποιήσεων χρειάζονται εξωτερική ρύθμιση SMTP."
+
+[ro-ro]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki este un wiki open-source pentru NAS-ul dvs. TerraMaster: paginile, reviziile și media sunt stocate ca fișiere text simplu, fără a fi nevoie de o bază de date. Ambalat din imaginea oficială de container DokuWiki (licență GPL-2.0), un singur container este o instalare completă. Toate datele wiki sunt stocate în folderul de date TOS, așa că faceți backup acelui folder împreună cu restul datelor NAS. Niciun cont nu este pre-creat: la prima utilizare, rulați instalatorul DokuWiki în browser pentru a crea contul de administrator și a seta politica de acces. Până când finalizați instalatorul, oricine poate ajunge la port ar putea prelua configurarea, așa că finalizați-l imediat și nu expuneți portul în afara LAN-ului înainte de aceasta. Nu este inclus niciun server de e-mail, așa că e-mailurile de resetare a parolei și de notificare necesită o configurare SMTP externă."
+
+[th-th]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki คือวิกิโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ: หน้า ประวัติการแก้ไข และสื่อจะถูกจัดเก็บเป็นไฟล์ข้อความธรรมดา ไม่ต้องใช้ฐานข้อมูล บรรจุจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการของ DokuWiki (สัญญาอนุญาต GPL-2.0) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์ ข้อมูลวิกิทั้งหมดจัดเก็บอยู่ในโฟลเดอร์ข้อมูล TOS ดังนั้นโปรดสำรองโฟลเดอร์นั้นพร้อมกับข้อมูล NAS ที่เหลือ ไม่มีการสร้างบัญชีไว้ล่วงหน้า: ในการใช้งานครั้งแรก ให้เรียกใช้ตัวติดตั้ง DokuWiki ในเบราว์เซอร์เพื่อสร้างบัญชีผู้ดูแลระบบและตั้งค่านโยบายการเข้าถึง จนกว่าคุณจะติดตั้งเสร็จ ใครก็ตามที่เข้าถึงพอร์ตได้อาจแย่งการตั้งค่าไป ดังนั้นโปรดดำเนินการให้เสร็จทันทีและอย่าเปิดพอร์ตออกนอก LAN ก่อนหน้านั้น ไม่มีเซิร์ฟเวอร์เมลรวมอยู่ ดังนั้นอีเมลรีเซ็ตรหัสผ่านและการแจ้งเตือนจึงต้องตั้งค่า SMTP ภายนอก"
+
+[vi-vn]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki là một wiki mã nguồn mở cho NAS TerraMaster của bạn: các trang, bản sửa đổi và phương tiện được lưu dưới dạng tệp văn bản thuần, không cần cơ sở dữ liệu. Được đóng gói từ hình ảnh container chính thức của DokuWiki (giấy phép GPL-2.0), một container duy nhất là một bản cài đặt hoàn chỉnh. Mọi dữ liệu wiki được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu thư mục đó cùng với phần còn lại của dữ liệu NAS. Không có tài khoản nào được tạo sẵn: trong lần sử dụng đầu tiên, hãy chạy trình cài đặt DokuWiki trong trình duyệt để tạo tài khoản quản trị viên và đặt chính sách truy cập. Cho đến khi bạn hoàn thành trình cài đặt, bất kỳ ai có thể truy cập cổng đều có thể chiếm quyền thiết lập, vì vậy hãy hoàn thành ngay lập tức và không để cổng lộ ra ngoài LAN trước đó. Không có máy chủ thư nào được bao gồm, vì vậy e-mail đặt lại mật khẩu và thông báo cần thiết lập SMTP bên ngoài."
+
+[id-id]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki adalah wiki sumber terbuka untuk NAS TerraMaster Anda: halaman, revisi, dan media disimpan sebagai berkas teks biasa, tanpa memerlukan basis data. Dikemas dari image kontainer resmi DokuWiki (lisensi GPL-2.0), satu kontainer adalah instalasi yang lengkap. Semua data wiki disimpan di folder data TOS, jadi cadangkan folder itu bersama data NAS Anda lainnya. Tidak ada akun yang dibuat sebelumnya: pada penggunaan pertama, jalankan penginstal DokuWiki di browser Anda untuk membuat akun administrator dan mengatur kebijakan akses. Sampai Anda menyelesaikan penginstal, siapa pun yang dapat mencapai port dapat mengambil alih penyiapan, jadi selesaikan segera dan jangan mengekspos port ke luar LAN Anda sebelum itu. Tidak ada server surat yang disertakan, sehingga e-mail reset kata sandi dan notifikasi memerlukan penyiapan SMTP eksternal."
+
+[ar-sa]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki هو ويكي مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: تُحفظ الصفحات والمراجعات والوسائط كملفات نصية عادية، دون الحاجة إلى قاعدة بيانات. مُعبأ من صورة الحاوية الرسمية لـ DokuWiki (ترخيص GPL-2.0)، حاوية واحدة هي تثبيت كامل. تُحفظ جميع بيانات الويكي في مجلد بيانات TOS، لذا انسخ هذا المجلد احتياطيًا مع بقية بيانات NAS. لا يوجد حساب مُنشأ مسبقًا: عند الاستخدام الأول، شغّل مُثبّت DokuWiki في متصفحك لإنشاء حساب المسؤول وتعيين سياسة الوصول. حتى تنهي المُثبّت، يمكن لأي شخص يصل إلى المنفذ أن يستولي على الإعداد، لذا أكمله فورًا ولا تعرّض المنفذ خارج شبكتك المحلية قبل ذلك. لا يتضمن خادم بريد، لذا تحتاج رسائل إعادة تعيين كلمة المرور والإشعارات إلى إعداد SMTP خارجي."
+
+[he-il]
+name = "DokuWiki"
+auth = "__PUBLISHER__"
+descript = "DokuWiki הוא ויקי בקוד פתוח עבור ה-TerraMaster NAS שלך: דפים, גרסאות ומדיה נשמרים כקובצי טקסט רגילים, ללא צורך במסד נתונים. ארוז מתמונת המכולה הרשמית של DokuWiki (רישיון GPL-2.0), מכולה אחת היא התקנה מלאה. כל נתוני הוויקי נשמרים בתיקיית הנתונים של TOS, לכן גבה את התיקייה הזו יחד עם שאר נתוני ה-NAS שלך. לא נוצר חשבון מראש: בשימוש ראשון, הפעל את מתקין DokuWiki בדפדפן כדי ליצור את חשבון המנהל ולהגדיר את מדיניות הגישה. עד שתסיים את המתקין, כל מי שיכול להגיע לפורט עלול להשתלט על ההגדרה, לכן השלם אותו מיד ואל תחשוף את הפורט מחוץ ל-LAN שלך לפני כן. לא כלול שרת דואר, לכן הודעות איפוס סיסמה והתראות דורשות הגדרת SMTP חיצונית."
