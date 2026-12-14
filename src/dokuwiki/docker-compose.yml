@@ -9,15 +9,17 @@ services:
     # publishes on Docker Hub as dokuwiki/dokuwiki.
     image: dokuwiki/dokuwiki:2026-07-14d
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     hostname: dokuwiki
     restart: unless-stopped
+    # Official layout: the single /storage volume holds
+    # all user data (pages, revisions, media, accounts,
+    # configuration and user-installed extensions).
+    # DokuWiki is flat-file based, so no database is
+    # needed. Back the whole TOS data folder up with
+    # the rest of the NAS data.
     volumes:
-      # Official layout: the single /storage volume holds
-      # all user data (pages, revisions, media, accounts,
-      # configuration and user-installed extensions).
-      # DokuWiki is flat-file based, so no database is
-      # needed. Back the whole TOS data folder up with
-      # the rest of the NAS data.
       - /Volume1/DockerAppData/__APP_ID__/data:/storage
     # Web interface only (Apache listens on port 8080
     # inside the container).
@@ -27,7 +29,7 @@ services:
       - TZ=${TZ:-Asia/Shanghai}
       # The image's documented timezone knob for PHP.
       - PHP_TIMEZONE=${TZ:-Asia/Shanghai}
-    # No user: override — the image entrypoint runs as
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image entrypoint runs as
     # root, chowns /storage to www-data, runs the storage
     # setup as www-data (33:33) and Apache drops
     # privileges itself.
